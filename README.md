@@ -1,4 +1,5 @@
-# jian-wei.zsh-theme
+# 见微 (jiàn wēi) — “see the small details”
+
 A minimal, modern zsh prompt theme that surfaces repo status at a glance.
 
 
